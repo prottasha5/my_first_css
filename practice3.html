@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Example</title>
+    <style>
+    /*Universal Selector */
+    * {
+      font-family: Arial, sans-serif;
+      margin: 50px;
+      padding: 20px 10px;
+      box-sizing: border-box;
+      text-align: justify;
+    }
+    /*Tag Selector (h1, p, div) */
+    h1 {
+      color: navy;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 16px;
+      margin: 10px 0;
+      text-align: center;
+    }
+
+    div {
+      padding: 15px;
+      margin: 12px 0;
+      border-radius: 10px;
+    }
+    h2 {
+      color: black;;
+      text-align: center;
+    }
+    /*Class Selector (.highlight) */
+    .highlight {
+      background-color: yellow;
+      color: black;
+      border: 2px solid orange;
+    }
+    .box {
+      background-color: lightblue;
+      border: 2px solid blue;
+    }
+    /*ID Selector (#special) */
+    #special {
+      background-color: lightgreen;
+      border: 2px solid green;
+    }
+</style>
+
+</head>
+<body>
+    <h1>CSS Selectors Demo</h1>
+
+  <div class="box">
+    <h2>Tag Selector Example</h2>
+    <p>This paragraph is styled using the TAG selector(p).</p>
+    <p>Headings are styled using the TAG selector (h1).</p>
+  </div>
+
+  <div class="highlight">
+    <h2>Class Selector Example</h2>
+    <p class="highlight">This paragraph uses the CLASS selector(.highlight).</p>
+    <p>Class can be used in multiple elements.</p>
+  </div>
+
+  <div id="special">
+    <h2>ID Selector Example</h2>
+    <p>This div is styled using the ID selector (#special).</p>
+  </div> 
+</body>
+</html>
